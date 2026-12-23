@@ -2,9 +2,9 @@
 
 Shows this on your Discord profile while GTA VI is running through a PC launcher:
 
-> **Playing Grand Theft Auto VI**
-> In Ocean Beach, Vice Beach
-> Vodka Launcher
+> **Playing Grand Theft Auto VI**<br>
+> In Ocean Beach, Vice Beach<br>
+> Vodka Launcher<br>
 > 1:12:40 elapsed
 
 It has two parts:
