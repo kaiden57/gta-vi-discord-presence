@@ -1,0 +1,87 @@
+Abismo Key|Mariana County|-4572.7|-7318.4
+Ambrosia|Kelly County|-3051.7|4044.3
+Belville|Leonard County|-971.3|3301.2
+Bobcat Key|Mariana County|-6325.3|-1834.6
+Bonanza|Lummox County|-3864.2|8367.6
+Buckskin Swamp|Kelly County|-4093.0|1121.5
+Capri|Mariana County|-6417.5|44.3
+Corsair Key|Mariana County|-852.6|-3762.4
+Crude Islands|Kelly County|-8455.0|2231.0
+Draper Island|Kelly County|-7716.8|4892.4
+East Lummox County|Lummox County|-1549.2|7384.3
+Emerald Springs|Kelly County|-3778.8|2586.5
+Featherstone Islands|Lummox County|-5521.8|8184.6
+Frampton Islands|Lummox County|-1661.6|8242.7
+Frogswater|Kelly County|-4175.4|4379.5
+Gellhorn|Kelly County|-5646.7|2575.1
+Grassrivers|Mariana County|-4733.0|-2423.6
+Grayson|Lummox County|-5537.5|6866.4
+Hamlet|Vice-Dale County|-2762.5|-3391.8
+Hyde Island|Lummox County|-2722.8|8960.4
+Kalaga|Lummox County|-3157.8|6921.3
+Key Lento|Mariana County|-2371.8|-6129.9
+Little Hardin Island|Leonard County|385.3|5810.1
+Manifest Canyon|Kelly County|-5304.3|5074.6
+Maroon Key|Mariana County|-4558.4|-6781.4
+Mile Zero Air Station|Mariana County|-6702.7|-6569.5
+Millport|Lummox County|-1289.7|6683.5
+Moreau|Lummox County|-3403.8|7740.6
+North Kelly County|Kelly County|-3547.0|5342.9
+North Leonard County|Leonard County|-2297.6|5743.2
+North Mariana County|Mariana County|-4623.8|-1156.6
+Permit Keys|Mariana County|-5712.0|-6279.5
+Port Gellhorn|Kelly County|-6329.9|4107.5
+Riquezas Keys|Mariana County|-8156.6|-6061.2
+Saint Attaway Islands|Lummox County|-3156.1|8536.8
+Shoeless Keys|Mariana County|-2730.8|-5110.7
+South Kelly County|Kelly County|-5438.6|794.3
+South Leonard County|Leonard County|-1711.4|2050.7
+South Vice-Dale County|Vice-Dale County|-1941.0|-2724.5
+South West Lummox County|Lummox County|-5220.0|6698.8
+Southwind|Mariana County|-6340.3|-6470.6
+VCIA|Vice-Dale County|-2453.1|-738.3
+Vice Beach|Vice-Dale County|1803.9|725.3
+Vice City|Vice-Dale County|-934.1|-45.5
+Waning Sands|Leonard County|-588.7|4866.0
+Watson Bay|Mariana County|-4784.9|-3383.6
+West Vice-Dale County|Vice-Dale County|-3821.3|105.7
+Wild Hog Point|Kelly County|-7546.8|3316.6
+Zephyr Islands|Lummox County|-6694.3|6105.6
+Balsero|Vice City|-2105.6|926.5
+Bayside|Vice City|-432.0|1369.9
+Catalan Key|Vice City|-212.5|-2105.5
+Crosstown|Vice City|-711.8|1161.3
+Dalton Island|Vice Beach|1931.8|-1347.4
+Decor District|Vice City|-208.6|2182.9
+Downtown|Vice City|-562.7|34.1
+East Big Pine|Grassrivers|-4076.6|-2560.2
+East Buckskin Swamp|Buckskin Swamp|-3299.4|1191.4
+East Pelican Valley|Grassrivers|-3065.9|-4251.8
+East Watson Bay|Watson Bay|-4062.5|-3051.2
+Gloriana Key|Vice City|819.2|-1597.8
+La Perle|Vice City|-788.6|1673.1
+Leaf Links|Vice Beach|591.9|2497.8
+Little Cuba|Vice City|-1146.3|77.1
+Millport Harbor|Millport|-937.6|7008.5
+North Bobcat Key|Bobcat Key|-6500.0|-1563.3
+North Key Lento|Key Lento|-2140.4|-5632.5
+North Watson Bay|Watson Bay|-4796.1|-3011.1
+Ocean Beach|Vice Beach|1706.0|483.1
+Peacock Bay|Vice City|-1218.8|-2113.5
+Port of Vice City|Vice City|715.3|-516.2
+Red Apple Orchard|Manifest Canyon|-6004.1|5200.5
+Rockridge|Vice City|-1288.0|942.7
+Rushwood Logging|Millport|-790.9|6510.5
+Salton|Vice City|-1286.8|-625.8
+South Pelican Valley|Grassrivers|-3945.4|-4805.1
+Southside|Vice City|-1769.5|-2130.8
+Starfish Island|Vice Beach|784.4|488.0
+Stockyard|Vice City|-317.9|1903.0
+Tequesta|Vice City|-830.0|-1094.1
+Tequesta Retreat|Vice City|-116.4|-1073.7
+Vinewood Beach|Waning Sands|470.6|4247.9
+Waning Sands Central|Waning Sands|-185.1|3944.0
+Washington Beach|Vice Beach|1583.8|2288.0
+Waxman Island|Vice Beach|274.7|305.2
+West Buckskin Swamp|Buckskin Swamp|-4468.6|1254.4
+Wild Hog Airfield|Wild Hog Point|-7433.6|3255.6

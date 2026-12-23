@@ -1,0 +1,18 @@
+vodka|AmericasLauncher|Vodka (Americas Launcher)
+vodka|vodka-rdna|Vodka-RDNA Launcher
+vodka-rdna||Vodka-RDNA Launcher
+vodka||Vodka Launcher
+larp|CNF-Larp-AMD|Larp-AMD Launcher
+larp|larp-more-better|Larp More Better
+larp||LARP Launcher
+viper-darner||Darner (VIper)
+darner||Darner Launcher
+victory||VIctory Launcher
+victory-amd||VIctory Launcher
+victory-nvidia||VIctory Launcher
+victory-intel||VIctory Launcher
+foxhound||Foxhound Launcher
+revictory||ReVIctory Launcher
+kelvaroq||Kelvaroq Launcher
+minixs||MiniXS Launcher
+shadder||SHADDER Launcher
